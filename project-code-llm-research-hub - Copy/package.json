@@ -1,0 +1,93 @@
+{
+  "name": "ai-agent-extension",
+  "displayName": "AI Agent IDE Integration",
+  "description": "AI agent integration for VS Code with frontend-backend communication",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:aiAgent.openPanel",
+    "onCommand:aiAgent.sendMessage",
+    "onView:aiAgentView"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiAgent.openPanel",
+        "title": "Open AI Agent Panel",
+        "category": "AI Agent"
+      },
+      {
+        "command": "aiAgent.sendMessage",
+        "title": "Send Message to AI Agent",
+        "category": "AI Agent"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "aiAgent.openPanel"
+        },
+        {
+          "command": "aiAgent.sendMessage"
+        }
+      ]
+    },
+    "views": {
+      "explorer": [
+        {
+          "id": "aiAgentView",
+          "name": "AI Agent",
+          "when": "true"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "aiAgentView",
+        "contents": "Welcome to AI Agent Integration.\n[Open AI Panel](command:aiAgent.openPanel)"
+      }
+    ],
+    "configuration": {
+      "title": "AI Agent",
+      "properties": {
+        "aiAgent.backendUrl": {
+          "type": "string",
+          "default": "http://localhost:3000",
+          "description": "URL of the AI agent backend server"
+        },
+        "aiAgent.timeout": {
+          "type": "number",
+          "default": 10000,
+          "description": "Request timeout in milliseconds"
+        },
+        "aiAgent.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API key for the AI agent backend (optional)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "@typescript-eslint/eslint-plugin": "^5.45.0",
+    "@typescript-eslint/parser": "^5.45.0",
+    "eslint": "^8.28.0",
+    "typescript": "^4.9.4"
+  },
+  "dependencies": {
+    "axios": "^1.2.0"
+  }
+}

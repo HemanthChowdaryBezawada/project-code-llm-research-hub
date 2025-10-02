@@ -1,0 +1,11 @@
+# Core web framework - Flask (easier setup)
+flask==2.3.3
+flask-cors==4.0.0
+
+# Optional AI/ML dependencies (install if you want real AI)
+# torch>=2.0.0
+# transformers>=4.35.0
+# numpy>=1.20.0
+
+# Basic utilities
+requests==2.31.0

@@ -1,0 +1,510 @@
+# LLM-Agent IDE Integration Project - Git Ignore File
+# Comprehensive gitignore for Python, Node.js, VS Code OSS, and ML/LLM development
+
+# =============================================================================
+# Python
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-meta/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# =============================================================================
+# Node.js / VS Code OSS
+# =============================================================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+out/
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Webpack
+.webpack/
+
+# =============================================================================
+# VS Code OSS Specific
+# =============================================================================
+
+# Build outputs
+out/
+out-**/
+src/vs/server/build/
+extensions/**/out/
+
+# Test outputs
+.vscode-test/
+test-results/
+
+# Generated files
+src/vs/platform/files/test/fixtures/resolver/examples/company.js
+remote/web/
+**/out/**
+**/build/**
+
+# Electron
+electron/
+.build/
+
+# VS Code extensions
+*.vsix
+
+# VS Code workspace files (keep settings but ignore specific workspace files)
+*.code-workspace
+
+# Language server logs
+.log
+
+# =============================================================================
+# FastAPI Backend Specific  
+# =============================================================================
+
+# Application logs
+logs/
+*.log
+*.log.*
+
+# FastAPI specific
+.fastapi/
+
+# Uvicorn logs
+uvicorn.log
+access.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Session files
+flask_session/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# =============================================================================
+# Machine Learning / LLM Development
+# =============================================================================
+
+# Model files (usually large)
+*.model
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.tflite
+*.bin
+*.safetensors
+
+# HuggingFace cache
+.cache/huggingface/
+transformers_cache/
+.transformers_cache/
+
+# PyTorch model checkpoints
+*.pth
+*.pt
+*.tar
+
+# TensorFlow saved models
+saved_model/
+checkpoints/
+*.ckpt
+*.ckpt.*
+
+# Weights and Biases
+wandb/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Dataset files (often large)
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.h5
+data/
+datasets/
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# Temporary processing files
+tmp/
+temp/
+.tmp/
+
+# =============================================================================
+# Conda / Environment Management
+# =============================================================================
+
+# Conda environments (if created in project)
+envs/
+.conda/
+conda-bld/
+
+# Conda package cache
+pkgs/
+
+# Environment activation scripts (generated)
+activate_env.sh
+
+# =============================================================================
+# Configuration & Secrets
+# =============================================================================
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+secrets/
+.secrets/
+credentials.json
+.credentials
+*.key
+*.pem
+*.p12
+
+# Configuration overrides
+config.local.yml
+config.*.yml
+!config.yml
+
+# API keys and tokens
+.api_keys
+.tokens
+*.token
+
+# =============================================================================
+# Operating System
+# =============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# IDEs and Editors
+# =============================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio
+.vs/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# =============================================================================
+# Build Systems and Tools  
+# =============================================================================
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+
+# Reasoning backend temporary files
+src/reasoning/tmp/
+src/reasoning/temp/
+src/reasoning/.tmp/
+
+# VS Code OSS build artifacts (large files)
+src/oss/out/
+src/oss/out-*/
+src/oss/.build/
+src/oss/extensions/*/out/
+
+# Large dependency caches
+src/oss/node_modules/
+**/node_modules/
+
+# Generated documentation
+docs/_build/
+docs/build/
+
+# Test coverage reports
+coverage/
+.coverage
+
+# Performance profiles
+*.prof
+*.cpuprofile
+*.heapprofile
+
+# Lock files (keep package-lock.json but ignore others)
+!package-lock.json
+!yarn.lock
+*.lock
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+
+# Archive files
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# =============================================================================
+# End of .gitignore
+# =============================================================================
